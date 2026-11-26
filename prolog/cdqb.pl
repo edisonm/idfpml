@@ -44,5 +44,3 @@
 :- reexport(library(clpcd)).
 
 clpcd_domain_ops:clpcd_module(cdqb, cdqb).
-
-:- initialization(set_clpcd(cdqb)).
